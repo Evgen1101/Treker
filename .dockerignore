@@ -1,0 +1,12 @@
+.git
+.gitignore
+.DS_Store
+Thumbs.db
+*.log
+*.pptx
+tz.txt
+README.md
+coverhero.png
+logoicon.png
+logomain.png
+patternbg.png
